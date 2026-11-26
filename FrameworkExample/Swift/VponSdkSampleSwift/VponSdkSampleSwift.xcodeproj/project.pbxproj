@@ -16,6 +16,7 @@
 		069AD90B1F8387C500166267 /* VponSdkInterstitialViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069AD90A1F8387C500166267 /* VponSdkInterstitialViewController.swift */; };
 		069AD90D1F8387D000166267 /* VponSdkBannerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069AD90C1F8387D000166267 /* VponSdkBannerViewController.swift */; };
 		3F907D3F8D94AC55B2519DAD /* Pods_VponSdkSampleSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CC44763625FBE5F080888AE7 /* Pods_VponSdkSampleSwift.framework */; };
+		B01486ED9D5777E01B531350 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8779620D27E55E1514B5A416 /* SceneDelegate.swift */; };
 		D037B4262B3A775E00920D91 /* NativeAdView.xib in Resources */ = {isa = PBXBuildFile; fileRef = D0864BAC2B29831E00ACBCE9 /* NativeAdView.xib */; };
 /* End PBXBuildFile section */
 
@@ -45,6 +46,7 @@
 		069AD90C1F8387D000166267 /* VponSdkBannerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VponSdkBannerViewController.swift; sourceTree = "<group>"; };
 		134B9BE4F0AC3885622AFB30 /* Pods-VponSdkSampleSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VponSdkSampleSwift.release.xcconfig"; path = "Pods/Target Support Files/Pods-VponSdkSampleSwift/Pods-VponSdkSampleSwift.release.xcconfig"; sourceTree = "<group>"; };
 		5B41417A4A661FF17A351E56 /* Pods-VponSdkSampleSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VponSdkSampleSwift.debug.xcconfig"; path = "Pods/Target Support Files/Pods-VponSdkSampleSwift/Pods-VponSdkSampleSwift.debug.xcconfig"; sourceTree = "<group>"; };
+		8779620D27E55E1514B5A416 /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		CC44763625FBE5F080888AE7 /* Pods_VponSdkSampleSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_VponSdkSampleSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0864BAC2B29831E00ACBCE9 /* NativeAdView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = NativeAdView.xib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -89,6 +91,7 @@
 				0647E9631F83431A00B51B9F /* Assets.xcassets */,
 				0647E9651F83431A00B51B9F /* LaunchScreen.storyboard */,
 				0647E9681F83431A00B51B9F /* Info.plist */,
+				8779620D27E55E1514B5A416 /* SceneDelegate.swift */,
 			);
 			path = VponSdkSampleSwift;
 			sourceTree = "<group>";
@@ -241,6 +244,7 @@
 				0695763C23EA4D6F00A50668 /* VponSdkNativeViewController.swift in Sources */,
 				069AD90D1F8387D000166267 /* VponSdkBannerViewController.swift in Sources */,
 				069AD90B1F8387C500166267 /* VponSdkInterstitialViewController.swift in Sources */,
+				B01486ED9D5777E01B531350 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
