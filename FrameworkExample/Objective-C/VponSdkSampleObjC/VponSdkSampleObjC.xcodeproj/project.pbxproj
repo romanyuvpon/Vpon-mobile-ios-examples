@@ -17,6 +17,7 @@
 		06F7AAA31F1DEA9500A74B6D /* VponSdkInterstitialViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 06F7AAA21F1DEA9500A74B6D /* VponSdkInterstitialViewController.m */; };
 		06F7AAA61F1DEADD00A74B6D /* VponSdkBannerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 06F7AAA51F1DEADD00A74B6D /* VponSdkBannerViewController.m */; };
 		5BBBA8A41261D31CC3629A5F /* libPods-VponSdkSampleObjC.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B8E7520753EFE2BCF9CAEA30 /* libPods-VponSdkSampleObjC.a */; };
+		9BD2869F1AEADED7053CEDE3 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = AD430A93F5C6E2E08BAB68F1 /* SceneDelegate.m */; };
 		D0C486EF2B2A9E7600454109 /* NativeAdView.xib in Resources */ = {isa = PBXBuildFile; fileRef = D0C486ED2B2A9E7600454109 /* NativeAdView.xib */; };
 /* End PBXBuildFile section */
 
@@ -50,7 +51,9 @@
 		06F7AAA21F1DEA9500A74B6D /* VponSdkInterstitialViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VponSdkInterstitialViewController.m; sourceTree = "<group>"; };
 		06F7AAA41F1DEADD00A74B6D /* VponSdkBannerViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = VponSdkBannerViewController.h; sourceTree = "<group>"; };
 		06F7AAA51F1DEADD00A74B6D /* VponSdkBannerViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VponSdkBannerViewController.m; sourceTree = "<group>"; };
+		610135C5B7A8421DF843E5FF /* SceneDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 		A5452114BEB3F7E44BD3D73D /* Pods-VponSdkSampleObjC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VponSdkSampleObjC.debug.xcconfig"; path = "Pods/Target Support Files/Pods-VponSdkSampleObjC/Pods-VponSdkSampleObjC.debug.xcconfig"; sourceTree = "<group>"; };
+		AD430A93F5C6E2E08BAB68F1 /* SceneDelegate.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
 		B82428EECEA3F43B6956D3C9 /* Pods-VponSdkSampleObjC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-VponSdkSampleObjC.release.xcconfig"; path = "Pods/Target Support Files/Pods-VponSdkSampleObjC/Pods-VponSdkSampleObjC.release.xcconfig"; sourceTree = "<group>"; };
 		B8E7520753EFE2BCF9CAEA30 /* libPods-VponSdkSampleObjC.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-VponSdkSampleObjC.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0864BA32B29819600ACBCE9 /* VponSdkSampleObjC-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "VponSdkSampleObjC-Bridging-Header.h"; sourceTree = "<group>"; };
@@ -117,6 +120,8 @@
 				06F7AA941F1DE9BC00A74B6D /* LaunchScreen.storyboard */,
 				06F7AA971F1DE9BC00A74B6D /* Info.plist */,
 				06F7AA861F1DE9BC00A74B6D /* Supporting Files */,
+				610135C5B7A8421DF843E5FF /* SceneDelegate.h */,
+				AD430A93F5C6E2E08BAB68F1 /* SceneDelegate.m */,
 			);
 			path = VponSdkSampleObjC;
 			sourceTree = "<group>";
@@ -267,6 +272,7 @@
 				06F7AA9F1F1DEA3700A74B6D /* VponMenuTableViewController.m in Sources */,
 				06936BE023F0ED9E0081D47A /* VponSdkNativeViewController.m in Sources */,
 				06F7AAA61F1DEADD00A74B6D /* VponSdkBannerViewController.m in Sources */,
+				9BD2869F1AEADED7053CEDE3 /* SceneDelegate.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
