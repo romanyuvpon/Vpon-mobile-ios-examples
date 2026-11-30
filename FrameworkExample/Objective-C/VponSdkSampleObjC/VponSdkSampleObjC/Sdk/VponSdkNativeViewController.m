@@ -7,8 +7,8 @@
 //
 
 #import "VponSdkNativeViewController.h"
-#import <VpadnSDKAdKit/VpadnSDKAdKit.h>
-#import <AdSupport/AdSupport.h>
+@import VpadnSDKAdKit;
+@import AdSupport;
 
 @interface VponSdkNativeViewController () <VponNativeAdLoaderDelegate, VponNativeAdDelegate, VponVideoControllerDelegate>
 
@@ -50,9 +50,6 @@
    
     VponAdRequestConfiguration *config = VponAdRequestConfiguration.shared;
     [config setTestDeviceIdentifiers:@[[ASIdentifierManager sharedManager].advertisingIdentifier.UUIDString]]; // 取得測試廣告
-    [config setTagForUnderAgeOfConsent:VponTagForUnderAgeOfConsentNotForUnderAgeOfConsent]; // 是否專為特定年齡投放
-    [config setTagForChildDirectedTreatment:VponTagForChildDirectedTreatmentNotForChildDirectedTreatment]; // 是否專為兒童投放
-    [config setMaxAdContentRating:VponMaxAdContentRatingGeneral]; // 最高可投放的年齡(分類)限制
   
     return request;
 }

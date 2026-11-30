@@ -26,9 +26,9 @@
 		<true/>
 	</dict>
 	<key>NSCalendarsUsageDescription</key>
-	<string>$(PRODUCT_NAME) use canlendar </string>
-	<key>NSCameraUsageDescription</key>
-	<string>$(PRODUCT_NAME) 需要使用掃描，希望能獲取您相機的使用權限。</string>
+	<string>$(PRODUCT_NAME) use calendar</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>$(PRODUCT_NAME) use calendar</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
 	<string>$(PRODUCT_NAME) use location </string>
 	<key>NSLocationUsageDescription</key>
@@ -62,10 +62,6 @@
 	<string>LaunchScreen</string>
 	<key>UIMainStoryboardFile</key>
 	<string>Main</string>
-	<key>UIRequiredDeviceCapabilities</key>
-	<array>
-		<string>armv7</string>
-	</array>
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
